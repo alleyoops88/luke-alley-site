@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Why I Love Basketball</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/fromscratch.css">
+    <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
+</head>
+<body id="top">
+
+    <div class="hero">
+        <img class="hero-ball" src="assets/img/basketball.svg" alt="Basketball">
+        <h1>Why I Love Basketball</h1>
+        <p class="tagline">I played in high school, and the game is still my favorite sport.</p>
+        <div class="menu">
+            <a href="#shot">Free throw</a>
+            <a href="#court">The court</a>
+            <a href="#highlights">Highlights</a>
+            <a href="#stats">Stats</a>
+            <a href="#game">Play a game</a>
+        </div>
+    </div>
+
+    <div class="content">
+
+        <div class="card" id="shot">
+            <h2>How to Shoot a Free Throw</h2>
+            <p>Every shooter has a routine. Here is a simple one to start with:</p>
+            <ol>
+                <li>Line up at the line
+                    <ul>
+                        <li>Feet shoulder-width apart</li>
+                        <li>Toes pointed at the rim</li>
+                    </ul>
+                </li>
+                <li>Set your hands
+                    <ul>
+                        <li>Shooting hand under the ball, guide hand on the side</li>
+                        <li>Elbow tucked in under the ball</li>
+                    </ul>
+                </li>
+                <li>Bend and shoot
+                    <ul>
+                        <li>Bend your knees and use your legs for power</li>
+                        <li>Extend your arm and flick your wrist</li>
+                    </ul>
+                </li>
+                <li>Follow through
+                    <ul>
+                        <li>Hold your pose until the ball goes through the net</li>
+                        <li>Keep your fingers pointed at the rim</li>
+                    </ul>
+                </li>
+            </ol>
+        </div>
+
+        <div class="card" id="court">
+            <h2>Know the Court</h2>
+            <img class="court-img" src="assets/img/court.svg" alt="Diagram of half of a basketball court showing the key, free-throw circle, three-point line, and hoop">
+            <p class="caption">Half court: the key, the free-throw circle, and the three-point arc.</p>
+        </div>
+
+        <div class="card" id="highlights">
+            <h2>Michael Jordan's 50 Greatest Plays</h2>
+            <p>Jordan is the player everyone measures the game against. This reel is a good place to see why.</p>
+            <div class="video-wrap">
+                <iframe src="https://www.youtube.com/embed/LAr6oAKieHk" title="Michael Jordan highlight reel" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+            <p class="caption"><a href="https://www.youtube.com/watch?v=LAr6oAKieHk" target="_blank" rel="noopener">Watch on YouTube</a></p>
+        </div>
+
+        <div class="card" id="stats">
+            <h2>2024-25 NBA Season by the Numbers</h2>
+            <p>Click and hover to explore this interactive Tableau story of player stats from last season.</p>
+            <tableau-viz src="https://public.tableau.com/views/2024-2025NBASeasonPlayerStatSummary/24-25NBASeason" width="100%" height="720" toolbar="bottom" hide-tabs></tableau-viz>
+            <p class="caption"><a href="https://public.tableau.com/views/2024-2025NBASeasonPlayerStatSummary/24-25NBASeason" target="_blank" rel="noopener">Open the visualization on Tableau Public</a></p>
+        </div>
+
+        <div class="card" id="game">
+            <h2>Play a Game</h2>
+            <p>Think you know your basketball words? Try my basketball Wordle clone.</p>
+            <a class="button" href="webapp.html">Play Hoops Wordle</a>
+        </div>
+
+        <div class="footer-nav">
+            <a href="#top">Back to top</a>
+            <a href="index.html">Back to my résumé</a>
+        </div>
+
+    </div>
+</body>
+</html>

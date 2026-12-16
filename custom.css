@@ -1,0 +1,9 @@
+/* Custom tweaks on top of the Clean Blog theme (BYU-style navy) */
+.masthead { background-color: #002e5d; background-size: cover; }
+.resume-section h2 { margin-top: 1.5rem; font-size: 2rem; color: #002e5d; }
+.resume-item { margin-bottom: 1.5rem; }
+.resume-item h3 { font-size: 1.35rem; margin-bottom: .25rem; }
+.resume-meta { font-style: italic; color: #6c757d; margin-bottom: .5rem; }
+.btn-primary { background-color: #002e5d; border-color: #002e5d; }
+.btn-primary:hover, .btn-primary:focus { background-color: #0a4a8f; border-color: #0a4a8f; }
+a { color: #0a4a8f; }
